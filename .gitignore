@@ -1,0 +1,21 @@
+# 虚拟环境和缓存
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 本机配置和凭据
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+
+# Git 记录备份、实验备份和大模型
+.git-backups/
+DTIAM_Lab/backups/
+**/AutogluonModels/
+DTIAM_Lab/DTIAM/models/BerMolModel_base.pkl
